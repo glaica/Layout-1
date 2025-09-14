@@ -1,0 +1,73 @@
+* {
+  box-sizing: content-box;
+}
+
+body {
+  margin: 0;
+  padding: 0px;
+  font-size: 15px;
+  background-color: lavender;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "sidebar subheader"
+    "sidebar main"
+    "sidebar footertop"
+    "sidebar footerbottom";
+  grid-template-columns: 150px;
+  gap: 5px;
+  padding: 8px;
+  background-color: pink;
+  border: 3px solid #333;
+  border-radius: 0px;
+}
+
+.header {
+  grid-area: header;
+  background-color: plum;
+  padding: 40px;
+  border: 2px solid black;
+  border-radius: 5px;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background-color: plum;
+  padding: 50px;
+  border: 2px solid black;
+  border-radius: 5px;
+  width: 40px;
+  height: 0 auto;
+}
+
+.main {
+  grid-area: main;
+  background-color: plum;
+  padding: 25px;
+  border: 2px solid black;
+  border-radius: 5px;
+}
+
+.footer-top {
+  grid-area: footertop;
+  background-color: plum;
+  padding: 180px;
+  border: 2px solid black;
+  border-radius: 5px;
+}
+
+.footer-bottom {
+  grid-area: footerbottom;
+  background-color: plum;
+  padding: 25px;
+  border: 2px solid black;
+  border-radius: 5px;
+}
